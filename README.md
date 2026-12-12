@@ -6,9 +6,13 @@ AeroMath turns a differential equation into an animated 3D wing motion. It was
 built for Computational Mathematics Lab to explore damping, eigenvalues and
 periodic forcing through experiments you can see and change.
 
+[Live demo](https://koushik-026.github.io/aeromath/) · [Google Colab notebook](https://colab.research.google.com/github/Koushik-026/aeromath/blob/main/AeroMath.ipynb)
+
 ![AeroMath simulation and graphs](assets/preview.png)
 
 ## Try it
+
+Open the [live showcase](https://koushik-026.github.io/aeromath/) to start exploring.
 
 Download the repository and open **index.html** in Chrome or Edge. On Windows,
 you can also double-click **Open Showcase.cmd**.
