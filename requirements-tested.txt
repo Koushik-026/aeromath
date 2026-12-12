@@ -1,0 +1,10 @@
+# Direct packages used for local validation (Python 3.12).
+# Add notebook>=7,<8 for the local notebook editor.
+numpy==2.5.4
+scipy==1.18.1
+plotly==7.1.0
+matplotlib==3.11.2
+ipywidgets==8.1.9
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel==7.4.0

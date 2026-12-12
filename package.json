@@ -1,0 +1,1 @@
+{"name":"aeromath-showcase","private":true,"type":"module","scripts":{"test:browser":"node browser-check.mjs"}}
